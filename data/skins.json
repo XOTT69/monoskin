@@ -1,5 +1,29 @@
 [
   {
+    "id": "kartka-69-do-dev-yatoho-dnya-narodzhennya-monobank",
+    "name": "Картка 69 до дев’ятого Дня народження monobank",
+    "method": "Донат на банку",
+    "status": "Доступний",
+    "minimumValue": 1,
+    "addedAt": "2026-11-22T17:04:44.699Z",
+    "lastVerifiedAt": "2026-11-22",
+    "description": "Донат від 1 гривні поки банка активна",
+    "sourceUrl": "https://send.monobank.ua/jar/98frbEw4cM",
+    "image": "skin/kartka-69-do-dev-yatoho-dnya-narodzhennya-monobank.jpg",
+    "imageHashes": [
+      "ddf9186b280b467da63c2ac92db06bb203e293fb63c04a332f74fccf38ee36dd"
+    ],
+    "isVisaOnly": false,
+    "isAdultOnly": false,
+    "featured": false,
+    "availabilityHistory": [
+      {
+        "date": "2026-11-22T17:04:44.699Z",
+        "status": "Доступний"
+      }
+    ]
+  },
+  {
     "id": "skin-pokiynoho-krymskoho-mostu",
     "name": "Скін покійного кримського мосту",
     "method": "Доступні всім",
