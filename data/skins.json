@@ -1,5 +1,29 @@
 [
   {
+    "id": "skin-vms-ukrayiny",
+    "name": "Скін ВМС України",
+    "method": "Донат на банку",
+    "status": "Доступний",
+    "minimumValue": 200,
+    "addedAt": "2026-11-25T21:50:10.940Z",
+    "lastVerifiedAt": "2026-11-25",
+    "description": "За донат на банку від 200 грн",
+    "sourceUrl": "https://send.monobank.ua/jar/9Rk8TqTvxq",
+    "image": "skin/skin-vms-ukrayiny.jpg",
+    "imageHashes": [
+      "8d8e62da91077939cf77d9ba80ca0b41adffb9321e146708ae2eabc7dfad3735"
+    ],
+    "isVisaOnly": false,
+    "isAdultOnly": false,
+    "featured": false,
+    "availabilityHistory": [
+      {
+        "date": "2026-11-25T21:50:10.940Z",
+        "status": "Доступний"
+      }
+    ]
+  },
+  {
     "id": "kartka-69-do-dev-yatoho-dnya-narodzhennya-monobank",
     "name": "Картка 69 до дев’ятого Дня народження monobank",
     "method": "Донат на банку",
