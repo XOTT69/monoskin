@@ -1,5 +1,29 @@
 [
   {
+    "id": "skin-prysvyachenyy-dnyu-svyatoho-mykolaya",
+    "name": "Скін присвячений Дню святого Миколая",
+    "method": "Доступні всім",
+    "status": "Доступний",
+    "minimumValue": 0,
+    "addedAt": "2026-12-06T11:36:00.233Z",
+    "lastVerifiedAt": "2026-12-06",
+    "description": "Тільки для дітей, отримання через пуш або видача через СВ",
+    "sourceUrl": "",
+    "image": "skin/skin-prysvyachenyy-dnyu-svyatoho-mykolaya-1-37a65e9f.webp",
+    "imageHashes": [
+      "37a65e9f46786a1276bd645a4139d3b8e39c161731cdc564eb42b953a440796e"
+    ],
+    "isVisaOnly": false,
+    "isAdultOnly": false,
+    "featured": false,
+    "availabilityHistory": [
+      {
+        "date": "2026-12-06T11:36:00.233Z",
+        "status": "Доступний"
+      }
+    ]
+  },
+  {
     "id": "skin-vms-ukrayiny",
     "name": "Скін ВМС України",
     "method": "Донат на банку",
