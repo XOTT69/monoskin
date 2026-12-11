@@ -194,11 +194,11 @@
   {
     "id": "skin-113-obr-tro",
     "name": "Скін 113 ОБР ТРО",
-    "method": "Безкоштовний",
+    "method": "Донат на банку",
     "status": "Доступний",
-    "minimumValue": 0,
+    "minimumValue": 300,
     "addedAt": "2026-10-31T15:45:45.372Z",
-    "lastVerifiedAt": "2026-10-31",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат від 300 грн.",
     "sourceUrl": "https://send.monobank.ua/jar/6DgA7bmCSB",
     "image": "skin/skin-113-obr-tro-1-2e16fad1.png",
@@ -213,13 +213,7 @@
         "date": "2026-10-31T15:45:45.372Z",
         "status": "Доступний"
       }
-    ],
-    "linkCheck": {
-      "checkedAt": "2026-12-11T06:25:08.069Z",
-      "status": 200,
-      "finalUrl": "https://send.monobank.ua/jar/6DgA7bmCSB",
-      "ok": true
-    }
+    ]
   },
   {
     "id": "skin-pidrozdilu-muramasa",
