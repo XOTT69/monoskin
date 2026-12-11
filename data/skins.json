@@ -246,7 +246,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-10-15T09:47:01.437Z",
-    "lastVerifiedAt": "2026-10-24",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Отримати можна за посиланням",
     "sourceUrl": "https://base.monobank.ua/ds/3APMnwFZDfxAff",
     "image": "skin/skin-dlya-studentiv-knu-im-tarasa-shevchenka-1-33c2323a.png",
@@ -297,7 +297,8 @@
         "status": "Недоступний",
         "reason": "скін видавався дітям за участь в IT-марафоні для дітей від GoITeens"
       }
-    ]
+    ],
+    "lastVerifiedAt": "2026-12-11"
   },
   {
     "id": "s-t-a-l-k-e-r-2",
@@ -320,7 +321,8 @@
         "date": "2026-10-11T14:05:08.441Z",
         "status": "Недоступний"
       }
-    ]
+    ],
+    "lastVerifiedAt": "2026-12-11"
   },
   {
     "id": "kryla-pomsty",
@@ -329,7 +331,7 @@
     "status": "Доступний",
     "minimumValue": 200,
     "addedAt": "2026-10-08T18:42:31.693Z",
-    "lastVerifiedAt": "2026-10-08",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат на банку від 200 грн",
     "sourceUrl": "https://send.monobank.ua/jar/6XC5Fdts4z",
     "image": "skin/kryla-pomsty-1-49fb5fd6.webp",
@@ -359,7 +361,7 @@
     "status": "Доступний",
     "minimumValue": 1,
     "addedAt": "2026-09-27T16:01:01.832Z",
-    "lastVerifiedAt": "2026-09-27",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат на будь-яку суму. Скін зʼявляється протягом 15-20 хв.",
     "sourceUrl": "https://send.monobank.ua/jar/85FFRfowa2",
     "image": "skin/it-arena.jpg",
@@ -389,7 +391,7 @@
     "status": "Доступний",
     "minimumValue": 300,
     "addedAt": "2026-09-21T14:03:51.577Z",
-    "lastVerifiedAt": "2026-09-21",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат від 300 грн",
     "sourceUrl": "https://send.monobank.ua/jar/8ogyhdHcGQ",
     "image": "skin/skin-misto-dobra-1-fc0696ca.png",
@@ -419,7 +421,7 @@
     "status": "Доступний",
     "minimumValue": 500,
     "addedAt": "2026-09-15T13:08:37.220Z",
-    "lastVerifiedAt": "2026-09-29",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Motohelp Brotherhood» на Base. Мінімальна сума підписки — від 500 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/75mgm8g7eX6wHV",
     "image": "skin/base-210-wallet_base_bmhelp_card_visa.png",
@@ -453,7 +455,7 @@
     "status": "Доступний",
     "minimumValue": 500,
     "addedAt": "2026-09-11T16:13:08.478Z",
-    "lastVerifiedAt": "2026-09-29",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Учасник Клубу Цукру» на Base. Мінімальна сума підписки — від 500 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/BUzNq168UYM6h9",
     "image": "skin/base-209-wallet_base_bcukr2_card_visa.png",
@@ -487,7 +489,7 @@
     "status": "Доступний",
     "minimumValue": 400,
     "addedAt": "2026-09-11T15:25:20.279Z",
-    "lastVerifiedAt": "2026-09-29",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «BASE CAMP» на Base. Мінімальна сума підписки — від 400 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/DqjuYpTUtQAzQ8",
     "image": "skin/base-208-wallet_base_bmagura_card_visa.png",
@@ -521,7 +523,7 @@
     "status": "Доступний",
     "minimumValue": 116,
     "addedAt": "2026-09-01T10:55:55.741Z",
-    "lastVerifiedAt": "2026-09-29",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Зупинити кровотечу 🩸» на Base. Мінімальна сума підписки — від 116 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/4eoRNPu1b3qjR4",
     "image": "skin/base-206-wallet_base_blotus_card_visa.png",
@@ -555,7 +557,7 @@
     "status": "Доступний",
     "minimumValue": 200,
     "addedAt": "2026-08-28T13:26:33.630Z",
-    "lastVerifiedAt": "2026-08-28",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат на банку від 200 грн",
     "sourceUrl": "https://send.monobank.ua/jar/sFU1dMu4U",
     "image": "skin/skin-mate-academy-1-dd1074ae.webp",
@@ -585,7 +587,7 @@
     "status": "Недоступний",
     "minimumValue": 0,
     "addedAt": "2026-08-28T13:24:42.832Z",
-    "lastVerifiedAt": "2026-08-28",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Видаються за отримання заробітної плати в  1-му окремому медичному батальйоні",
     "description": "За отримання Зарплати в 1-му окремому медичному батальйоні",
     "sourceUrl": "",
@@ -611,7 +613,7 @@
     "status": "Недоступний",
     "minimumValue": 0,
     "addedAt": "2026-08-24T12:36:10.819Z",
-    "lastVerifiedAt": "2026-08-30",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат на банку він 350 грн",
     "sourceUrl": "https://send.monobank.ua/jar/5mNCrZJrRF",
     "image": "skin/z-dnem-nezalezhnosti-ukrayiny-skin-kolo-1-c172d150.png",
@@ -645,7 +647,7 @@
     "status": "Доступний",
     "minimumValue": 300,
     "addedAt": "2026-08-23T16:43:07.710Z",
-    "lastVerifiedAt": "2026-08-23",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат від 300 грн",
     "sourceUrl": "https://send.monobank.ua/jar/3AFkmeioK3",
     "image": "skin/prapor-nezalezhnosti-by-lnj-1-0b67e055.webp",
@@ -675,7 +677,7 @@
     "status": "Доступний",
     "minimumValue": 100,
     "addedAt": "2026-08-20T13:30:53.034Z",
-    "lastVerifiedAt": "2026-09-29",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Еней» на Base. Мінімальна сума підписки — від 100 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/56xUrZNMXJKgsK",
     "image": "skin/base-205-wallet_base_btverdn_card_visa.png",
@@ -709,7 +711,7 @@
     "status": "Доступний",
     "minimumValue": 200,
     "addedAt": "2026-08-16T04:43:28.249Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Аніме любитель» на Base. Мінімальна сума підписки — від 200 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/AUmiQwYboffeC2",
     "image": "skin/olsior-1-7164bba4.webp",
@@ -745,7 +747,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-16T04:40:22.076Z",
-    "lastVerifiedAt": "2026-08-16",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За підписку від 200 ₴/міс",
     "sourceUrl": "https://base.monobank.ua/notalka#subscriptions",
     "image": "skin/notalka-1-b10f4ca1.webp",
@@ -775,7 +777,7 @@
     "status": "Доступний",
     "minimumValue": 75,
     "addedAt": "2026-08-13T22:37:36.009Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Іскра» на Base. Мінімальна сума підписки — від 75 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/B6KiGGsieTFqRA",
     "image": "skin/413-okremyy-polk-syl-bezpilotnykh-system-reyd-1-4492dc9e.webp",
@@ -811,7 +813,7 @@
     "status": "Доступний",
     "minimumValue": 100,
     "addedAt": "2026-08-12T21:26:24.128Z",
-    "lastVerifiedAt": "2026-08-13",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат на банку від 100 грн",
     "sourceUrl": "https://send.monobank.ua/jar/5PEYzkmTen?fbclid=IwY2xjawL-ooBleHRuA2FlbQIxMQABHinYXRAQW2o9c9HjbvaIAZG_1NcpgKKPtLZcHTTDxbv-wT5NsSV7_zoRSKc2_aem_ogg0nCtupZ5xMcESGHGZQA",
     "image": "skin/vid-bryhady-khartiya-1-fe938bf9.webp",
@@ -835,7 +837,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-12T11:49:17.010Z",
-    "lastVerifiedAt": "2026-08-12",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Доступно всім клієнтам",
     "sourceUrl": "",
     "image": "skin/tsytaty-kota-kozhnoho-dnya-nova-1-dfa8728a.webp",
@@ -853,7 +855,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-12T11:47:52.865Z",
-    "lastVerifiedAt": "2026-08-12",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Доступна всім клієнтам",
     "sourceUrl": "",
     "image": "skin/lehendarna-stela-na-v-yizdi-v-donetsku-oblast-1-3a77919b.webp",
@@ -871,7 +873,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-12T11:43:04.356Z",
-    "lastVerifiedAt": "2026-08-12",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний всім клієнтам",
     "sourceUrl": "",
     "image": "skin/kudy-podilasya-zarplatnya-1-df1a4715.webp",
@@ -889,7 +891,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-12T11:40:15.031Z",
-    "lastVerifiedAt": "2026-08-12",
+    "lastVerifiedAt": "2026-12-11",
     "description": "СКІН доступний всім Клієнтам автоматично",
     "sourceUrl": "",
     "image": "skin/stalker-1-da76a301.png",
@@ -907,7 +909,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-09T20:33:47.027Z",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Отримати можна відсканувавши QR з зошита Шкільного набору 2026 або за посиланням",
     "sourceUrl": "https://base.monobank.ua/ds/41jF7um9Pvo385",
     "image": "skin/kartka-krishtianu-ronaldu-z-zoshyta-shkilnoho-naboru-2026.jpg",
@@ -937,7 +939,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Банку закрито",
     "imageHashes": [
       "e90b61a1dccdca4f4e3e9b30a13d0d3879fe8aa0d2490285bbb700f30b6fc179"
@@ -956,7 +958,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "30f34fa5a8537d85c8b18807e1608fd726f4f9ccf2ac09fd6e66161dcf3eac2b"
     ],
@@ -980,7 +982,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "7d4264f2be015c4f6dde7b51f720567027d2c70eb1452e8f25dbefd830b523dc"
     ],
@@ -1004,7 +1006,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "8f4bde3192e25fe41af3ef58e9d1ad108281730630dc2c03a250adb217f2eddb"
     ],
@@ -1028,7 +1030,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "9e0ccfc08f7a72a9ab07b2f405fb368cbcbbdac10e497ad0460938390a298a6b"
     ],
@@ -1052,7 +1054,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "e085edf88ab4a334247cb4439ea6a2e2dbf44e1a0b1edb514d2bd66ac14bc7ba"
     ]
@@ -1070,7 +1072,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "7ddb33de246c37391778a40ecf5d6c6d0c24fd1c3dddcac7c5d261012fee7444"
     ],
@@ -1094,7 +1096,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "ecb1d72761e89a7baf5d64d116cca24716a29c92536db39255d3998dd1cc381d"
     ]
@@ -1112,7 +1114,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "f8b096939a5bf37367ae125095d35d01d7b4bad824475c1dabf6ab48a1660fa9"
     ]
@@ -1130,7 +1132,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "9003e674011c783bd5ee00be36a5d352189a91524d1712eb19324147bc81f5c1"
     ],
@@ -1148,7 +1150,7 @@
     "status": "Недоступний",
     "minimumValue": 0,
     "addedAt": "2026-08-09T07:57:39.574Z",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "description": "за донат від 100 грн. Банка закрита.",
     "sourceUrl": "",
     "image": "skin/maincast-kh-cs2.png",
@@ -1172,7 +1174,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "92314b460a35617670cf0bcbd8d8167f258380cd9122ff6dab94c92054e1ae3a"
     ],
@@ -1196,7 +1198,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "3bc139339e8326ce750982bfb3d2368363df523ad7798b933bacea6672af2a4f"
     ],
@@ -1221,7 +1223,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "f3c1c441dea741637dd5d5511dca774621c456527756e8df0615d6879a752043"
     ],
@@ -1245,7 +1247,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "a61ef278f66f5f616834bd1f9e5fbe15ac1cabba8f7342890a5e3590e828c703"
     ]
@@ -1263,7 +1265,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "d357185079aaf0cbb3fe41afa7f3e654528149a2d8f71ec64510f1adab4a3383"
     ]
@@ -1281,7 +1283,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "61df1e7fd56f2b5d80837a6ffecfa1561eabb63d7036b324ca6123d4527dbedc"
     ],
@@ -1306,7 +1308,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "f73d9c0524ec011598d282c224bddb279994b129f5ea987bcca6fdb37e23e33b"
     ],
@@ -1330,7 +1332,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "b92bf7845bca8e1cfa44d341dfdce465ce1d43b4c0abb73caf4de200e058e293"
     ]
@@ -1348,7 +1350,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "91b5acf664109347abad51a4451087bf0215484e8cd36102dd06d56837b7da33"
     ],
@@ -1372,7 +1374,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "c2ff2ca8c274f303b154de64fa0e2e2c1bb82b1461d7aa63321c13641775e95f"
     ]
@@ -1390,7 +1392,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "c47dca1d0dca0758915d538479a94769bf3ee1cc6db469703d70ecea6c90d4f7"
     ],
@@ -1415,7 +1417,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "9e1cb4bebc1f45c26a0353e9b7f89e317fa58f6d3f4750495196650d2ceeb197"
     ],
@@ -1440,7 +1442,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "64c87da7f8c16cc12264331d2d2f2c7fad51f3ead530b03c2fe1bb04d854e084"
     ],
@@ -1464,7 +1466,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "5f3886dc42329b1a6f16f6128439afa4d287d04f2b01a38ec51108bec3c244d9"
     ],
@@ -1488,7 +1490,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "bf006fa5593f94097343d4e48289c7db20e580a45f2df8716c8dd5fc7ddcb63e"
     ],
@@ -1513,7 +1515,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "632967ac07ab3fe9f429de916b3a206a117321504691efae8b96929e255dcbbb"
     ],
@@ -1538,7 +1540,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "8e0556c343df62f5b266f3fa9d3c7848f7134f21fe6a47a983524769b891f783"
     ]
@@ -1556,7 +1558,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "e21fca0e0585540f629f6b24e9c9cda0f658a9ea26a68700aa03f68bfa54d340"
     ],
@@ -1574,7 +1576,7 @@
     "status": "Доступний",
     "minimumValue": 100,
     "addedAt": "2026-08-09T06:52:36.152Z",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат від 100 грн",
     "sourceUrl": "https://send.monobank.ua/jar/6Rc2E4tTLD",
     "image": "skin/zhovta-forma-zbirnoyi-ukrayiny.jpg",
@@ -1604,7 +1606,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "3d95a382404964e8a25495c31c3480aa311420fc789af78d4b33c91c00001516"
     ],
@@ -1628,7 +1630,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "a27c5021170ee20b03cee6ebc7f7de07ebafd183f0b4df928b9b85c07089b582"
     ],
@@ -1646,7 +1648,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-09T05:53:10.016Z",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Шкільний набір mono",
     "sourceUrl": "https://base.monobank.ua/ds/GHdagn4dtcwc2",
     "image": "skin/lego.png",
@@ -1676,7 +1678,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "9092dbbf4daebadf6e34e0d0e8446ca81866bab42d26558fb6201a4e57eaeaba"
     ],
@@ -1700,7 +1702,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "770bf5aeecc9773a41ee3a68832b346cc0ea77cf46df937a366085395009e51d"
     ],
@@ -1724,7 +1726,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "9bd2c4dd304fa78b7d72db4bdae2e6b40ab729225aac8f2a55fc82c03a662b9f"
     ],
@@ -1748,7 +1750,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "0fdfec857396a9f660377d8e5f4a7984c3d343201c2110005e934bb0f67efb75"
     ],
@@ -1772,7 +1774,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "a7a19de9054095580c0183b6fa0591c464ab6ef80f6b79943bf814a67e205683"
     ],
@@ -1796,7 +1798,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "featured": false,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "00d69e87b14b49629a1a255137040312ec5ca8c50f17f1a976ff7f963dacddc3"
     ],
@@ -1813,7 +1815,7 @@
     "method": "Донат на банку",
     "status": "Доступний",
     "minimumValue": 300,
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Донат від 300 грн",
     "sourceUrl": "https://send.monobank.ua/jar/2cmk5diKkQ",
     "image": "skin/skin-kolo.webp",
@@ -1844,7 +1846,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T01:38:06+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "7f877d1a3bafb72767845a29b299b01c05ec8f66648fabac252325d52d9dbc5d"
     ],
@@ -1872,7 +1874,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T01:13:24+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "c9a647507997cb366f157ed8d554219c23c4606fce920150a40e57c1822026fe",
       "204db342558676cea38c59d82b4ef29a84304a653b415c4756dd21efa776d041"
@@ -1897,7 +1899,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T01:11:52+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "65996cd4c10174333be9941c7965995b4d40c4eab699b20aa15e98ee25f976c9"
     ],
@@ -1915,7 +1917,7 @@
     "status": "Недоступний",
     "minimumValue": 0,
     "addedAt": "2026-08-06T01:10:26+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Річниця минула)",
     "description": "Видавався на 8 річницю monobank",
     "sourceUrl": "",
@@ -1951,7 +1953,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T01:08:53+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "4c98f2aa422131a82910663be3e277d5e3793c2611395043a59e0b03cffecf13"
     ],
@@ -1975,7 +1977,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T00:44:40+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "b7ff52988638e99751f05a76de33b57c53fc95ab90317733443f10e0d87c5cd0"
     ],
@@ -1999,7 +2001,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T00:27:04+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "13dd9f2824f1b4def0bbff8f4b77c760ccd34aac5b50d74323942fa28cdb0b98"
     ],
@@ -2017,7 +2019,7 @@
     "status": "Недоступний",
     "minimumValue": 0,
     "addedAt": "2026-08-06T00:16:16+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Видається виключно працівникам unit travel",
     "sourceUrl": "",
     "image": "skin/unit-travel.png",
@@ -2041,7 +2043,7 @@
     "status": "Недоступний",
     "minimumValue": 0,
     "addedAt": "2026-08-06T00:13:37+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Видається виключно працівникам kavitech",
     "sourceUrl": "",
     "image": "skin/kavitech.png",
@@ -2071,7 +2073,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T00:11:10+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "07e2fa3ea207cc1cfb091644381c77e86699d85adea86da1495795c0b8d33d86"
     ]
@@ -2089,7 +2091,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T00:09:07+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "cb23de52e9f9a935bc780a72244ee1625a729b4a1ad42b1575a76188094f56c5"
     ]
@@ -2107,7 +2109,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T00:07:51+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "b30a9d9ad7810caa4cdb2c802fb28b06a1d4575dc62aa1015b732a3f4159b9d8"
     ]
@@ -2125,7 +2127,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T00:05:33+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "fdcfc2c5f7193cc1f548e9f4e19e8787e4c88af51b90d414de1309e99bbf897d"
     ]
@@ -2143,7 +2145,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-06T00:02:14+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "2d202dbd6614f5442c448aaf3454e62f67f50d46bde9b0a613d62cb0481da818"
     ],
@@ -2167,7 +2169,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T23:57:10+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "ba2829400c8c4d4c4fffd0211881dafcab48b3cfd6246fd7678287f19641298e"
     ]
@@ -2185,7 +2187,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T23:24:09+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "25a5f643ad59fdb42a4334d9e4f59ca273c1efda83e2d7bc70cffbaa2b6d5f03"
     ]
@@ -2203,7 +2205,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T22:50:46+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "1d589118a245ad6bdb1ef7f549dc6c2777911317a42b0df6bc8e73f19f02daf9"
     ]
@@ -2221,7 +2223,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T19:18:16+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "1f90147e582dd5346797e86aa8dde9468f39080a545bacb414bb7374fef31b80"
     ]
@@ -2239,7 +2241,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T19:09:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "d7984e68dafdcaae401f80f6532eba5ce6fa7e91af0fe6d7e5e27e7e7ddab759"
     ],
@@ -2263,7 +2265,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T19:06:18+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "dcaa163c7c6061fce759d6d5fa8d51205eaf3fed30c737708775b77c890c2082"
     ],
@@ -2287,7 +2289,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T19:01:05+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "27ca06f59c10af4932e8714d62513795fd38735cbe9bd70a6170d052a9fd592a"
     ],
@@ -2311,7 +2313,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T18:47:35+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "c030147367c8c283d859171200d390c11f1ce596b8a82f1b50910ad1b03c8a2e"
     ],
@@ -2335,7 +2337,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T18:46:35+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "e1f9e97634e9bf0fa6fcfafe47c897fb90018de999147652181e238374de002c"
     ],
@@ -2359,7 +2361,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T18:27:51+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "e7f034d6d2cb41b0e50de653f06a1e8ca670a13284dcf552030021fb7db5bb51"
     ]
@@ -2377,7 +2379,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T18:22:54+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "dadd05f744b879e2d520dc639d655158bd9b3cb89c69fd9ad6a9c06945ac6d92"
     ],
@@ -2401,7 +2403,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T18:18:04+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "be1aa01511e91fd3ddac35367e3dadc10d1f07b6dc266b9378e2fe8013012720"
     ],
@@ -2425,7 +2427,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T18:03:09+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "525f650cabba3de6c28fcbf529bd57cf376d7eac34dd69e164c322f26117be09"
     ],
@@ -2449,7 +2451,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T18:00:20+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "4924bef6fc7435461f1bcba4a0b9efba549677177344a99eaf9e1fef8e06b82f"
     ]
@@ -2467,7 +2469,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T17:58:10+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "1a2dd71607942e3bb802dc3dd92f82617bc260700f6a79f6e3182f76c6317d44"
     ],
@@ -2491,7 +2493,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T17:50:21+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "5164e59d3a1cb413275ee7c117dc8c3cee8c8d5571d909ebffa1197e32e280bb"
     ],
@@ -2515,7 +2517,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T17:47:22+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "df2257ed712acbdba550b7431afa59da2d504688598fafe205281c2d1d8afc4e"
     ]
@@ -2533,7 +2535,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T17:00:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "02cebc430a1211deff71386691a4d6d264662ed219ea1b2c853625b0d4477e6e"
     ]
@@ -2551,7 +2553,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T16:56:29+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "ec64987288e049aba3df5d10542dc41c946d47e9f02dca8f78ee2f5de1fb1d1a"
     ]
@@ -2569,7 +2571,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T16:55:27+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "4a6523a8761854e5d7cbfee539fffad73ff6e7af79db18c8a0dc58105c8e0f61"
     ]
@@ -2587,7 +2589,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T16:43:09+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "3ba2512039990c0964bd69f56f070dd07b91bbb58cf92de1bb6a671ae15a601b"
     ]
@@ -2605,7 +2607,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T16:40:54+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "cd21403b21b1d5f65a6d692cb700e847152ff5696e588382c1e5135c827afada"
     ]
@@ -2623,7 +2625,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T16:33:25+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "d571abb0949e903452e13c9d35e043aafba71df52bf5d2264de8e3e6f13a2721"
     ]
@@ -2641,7 +2643,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T16:28:47+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "16d2df61df844fd7cc6e3ac06bafd118ba8bd9eb846d8eb8d421e4c5db3602e7",
       "637db4f9377e5eee6d813e32e74b08a4398ddbbedfc9335b2bc6acc361dae950"
@@ -2671,7 +2673,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T16:20:57+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "d1b57475902071ea77d1e23ad80dea74bd2a116b5348c85107e5e619e5cf62d6",
       "2ea2893b57a7df5430e57522baf9d0c4432c207ff64a77121ab71cc33ed30f4f"
@@ -2707,7 +2709,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T16:06:56+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "4dd6ca99f358a4fde4335bfa8ec7595a94de77f8502da0baaf1a00d03d512ee9",
       "ff67f8e57d284e217f467d1ad52cb97181b0cebda397ba6ae51b0638a8d1694d",
@@ -2735,7 +2737,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T15:59:46+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "1b22ecc2d020cae4dbdfa529241900c43719ec0a42413467b5dd86d36d54bd54",
       "7e6e8118baf523522953687a3258c84c79ac4884f191ef1d3fcbfa9e37e10d51"
@@ -2758,7 +2760,7 @@
     "method": "Підписка Base",
     "status": "Доступний",
     "minimumValue": 50,
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Друг» на Base. Мінімальна сума підписки — від 50 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/BNgW9zh7iBf6hC",
     "image": "skin/skin-1785934549915.png",
@@ -2788,7 +2790,7 @@
     "method": "Підписка Base",
     "status": "Доступний",
     "minimumValue": 500,
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Дякую» на Base. Мінімальна сума підписки — від 500 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/4amNiLCN7gaF1C",
     "image": "skin/skin-1785934107317.png",
@@ -2833,7 +2835,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-05T15:38:02+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "cd7946ee3eb3d6eed05a35f902fd84359a3eafd4e50f67a91e782fde25908055",
       "9440018cd05f9d7b77767dcd194d83bc9692c956a2d877ef5e5b18947f28034a"
@@ -2863,7 +2865,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-04T19:21:47+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "016c790599fd4073e61af849b205a7e70bc5a74e53d5dcc1a4b56f4b972f759b"
     ],
@@ -2887,7 +2889,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-04T18:33:49+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "993b87813baf19405fed2988226028808a2f667a0e5bf09f1294a264036ca4cd"
     ],
@@ -2911,7 +2913,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-04T18:07:49+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "f18d037ee1678a77aec6e3b4aac7e512cb820b36a1bb6079a59cb5ab2e5306e8"
     ],
@@ -2935,7 +2937,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-04T18:04:03+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "bdc29ad44ee8880b60c6b0eb167fb79a4e01b2281c7ab7897d9f0f2c03c16658"
     ],
@@ -2959,7 +2961,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-04T17:55:59+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "49a2bc20c6b47c98b1003356cb3b04ab449931eb663e5360bff46447e70ab592"
     ],
@@ -2983,7 +2985,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-04T17:53:02+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "2f679c7f94c548dfe855e61ae9f0d803e0f4f44d0e64ad7dd0077db34f9dcfa4"
     ],
@@ -3007,7 +3009,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-04T17:31:59+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "fec18ef159dec1075b1acc7b66c4b84cee0aa91d697e671251286318f70f7435"
     ],
@@ -3031,7 +3033,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-04T17:28:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "26e817a32ef9ba0541e915612ff06eade1cf71dbc9501ec6c57ae9767d7c8ecb"
     ],
@@ -3049,7 +3051,7 @@
     "status": "Недоступний",
     "minimumValue": 0,
     "addedAt": "2026-08-03T23:38:53+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Він залишився діючим в Apple/Google pay тільки у тих Клієнтів, які встигли його встановити\nНа жаль, скін GTA довелося прибрати на вимогу платіжних систем.\nАле ми сподіваємося повернути його, можливо, в оновленому вигляді. Якщо все вийде — скін автоматично повернеться до галереї. Тримаємо кулаки! 🎮",
     "description": "Він залишився діючим в Apple/Google pay тільки у тих Клієнтів, які встигли його встановити\nНа жаль, скін GTA довелося прибрати на вимогу платіжних систем.\nАле ми сподіваємося повернути його, можливо, в оновленому вигляді. Якщо все вийде — скін автоматично повернеться до галереї. Тримаємо кулаки! 🎮",
     "sourceUrl": "",
@@ -3074,7 +3076,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-03T23:37:16+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "b16faa4d1f8975e35dcf8b30e23f02fe792cb53c1f67407cf433633daee700ac"
     ]
@@ -3092,7 +3094,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-03T23:19:09+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "23b1593b5d3d32bd79578e0c24138f0674dc0111c21dac50ef2482d61effd133"
     ],
@@ -3116,7 +3118,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-03T21:31:31+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "49681b99833b0b9d75b17a37be4dc249435e69372c87a29c2566fae7703b8263"
     ],
@@ -3139,7 +3141,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "8081b4b21ebb48c76db101e359164e6f9b4d59e24570a282759a4731955f1b51"
     ],
@@ -3162,7 +3164,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "901362e087e56cc35b6f0f2ad560b08382564f5c6ba192b477a868b44086c12a"
     ],
@@ -3185,7 +3187,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "173772c0254e5be19957172af7e7b6ed77920e683d68a6f7b7e93c433ad9c9f9"
     ],
@@ -3208,7 +3210,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "4baa687604c2c5c631d657a1988ed7527686b90b80f2586650df82f94ccab36f"
     ],
@@ -3231,7 +3233,7 @@
     "isVisaOnly": true,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "9752d78404b6f47cdbbe5027b7cb0f3bf6236c36c5e1f35f6a4b7d799102820d"
     ]
@@ -3249,7 +3251,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-03T22:43:58+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "445be02383325edcf2e19de56d70c6a0c5ec1a3d7bea8b7d6231440ee13dc04b",
       "9895d631d815a2ec1d21909450e1c131d1bdbfaa633963457b94197e24799bbd"
@@ -3278,7 +3280,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "6239708f94a83de5108d89d725f787142b4dcbee75ef1975ad408c7478fa021b",
       "c95fe9cbb72d9873a5c7ff0a2e9affdea27e60f9d6ad4d2bdbce2b83f85a0851"
@@ -3307,7 +3309,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "94f7e2ddd8cac8030b5392745bbd67a2130ea2f498f3a005faf8d17c9431e6c3"
     ],
@@ -3330,7 +3332,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "53f53db19c6bd64779b4e023d2ec65438016174d7e33ca7cbc393bba554fcf54"
     ],
@@ -3353,7 +3355,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "9c957ad6027d33be93247fadf9dcf74af156ce1dbd9ddf2965abc450f98f2f0a"
     ],
@@ -3376,7 +3378,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "0ca08d9529ae6daee6e1bbb30b22ed5103e556b9d552f656c3b16834cba5411d"
     ],
@@ -3399,7 +3401,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "ef06cc16edc06d181f90afc18ff64beb33ef76c6ecfd91d2f16df9caa482268b"
     ],
@@ -3422,7 +3424,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "00f7df7bd2ab9e1cc7ee65062e024501f20163c2d032df1dec324fe93ae168b1"
     ],
@@ -3445,7 +3447,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "517a079be179f4d0d1595238ad1550f367def4dbf4fb3ef09e600e14fdb931f0"
     ],
@@ -3468,7 +3470,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "adacfa68aec660d0e05e94f099e13d1256b553703678dbcc0265dd8d610c3950"
     ],
@@ -3491,7 +3493,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "14da43db9b6de9bb97ea7644bcb14fe80fc64b6b333ad297229c855ff0c4ae71"
     ],
@@ -3514,7 +3516,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "665c5100a2235e138badbb7f3717854533cbf8d7a3e999e6a286aefd177806bc"
     ],
@@ -3537,7 +3539,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "cc1c65398101106696484378360cc972c1f919ecd7cd2e42fe41979d757e79c7"
     ],
@@ -3560,7 +3562,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "fe358d1c9902f1df1459e27fd772e1cb58590b172c07acb2b973ba1da9bdce36"
     ],
@@ -3583,7 +3585,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "fca0c98bc6f73a9a207a7d428863fb733b27e044630c0310ecfe94711550f5bf"
     ],
@@ -3606,7 +3608,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "ce2f8312e9bd1c50de2ee76f4924a06d0bf9630d4a6f10c99c01527e3019df74"
     ],
@@ -3629,7 +3631,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "ab585e9dea48a779bd589586c27da8389c2d0b18ca4b767c2a410ee1a99217b5"
     ],
@@ -3652,7 +3654,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "2c640c51a59073ce795fa7c6822b30225632ee5d334bddf4c9d3ea6fe2c2b598"
     ],
@@ -3670,7 +3672,7 @@
     "status": "Недоступний",
     "minimumValue": 0,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін картки monobank × Живчик з номіналом 50 грн, створений у межах колаборації до виходу напою Живчик x mono 2.0 з лавандою. Скін надається за покупку продукту в market by mono та є частиною промокампанії разом з унікальним стікерпаком і предметами для аватара, що активуються через QR-код на банці",
     "sourceUrl": "",
     "image": "skin/50uah.png",
@@ -3703,7 +3705,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "dcbfba66f24f2ef3a0d790a85538661dafacabcbb0559ecbc33146c5e9f1f8be"
     ],
@@ -3726,7 +3728,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "fefecc852db8ad99ff5f0e9806c9d71a9ac290e588d55d055e2e1e7843798a66"
     ],
@@ -3749,7 +3751,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "46ebb0adcaa202d935c4f236c9e7da630a2b54c69e44d964c7d9252a3cdb5aa6"
     ],
@@ -3772,7 +3774,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "798421f90780894facf3fa39c364b82ecef3d9ca7a04740a7a643360d6a67607"
     ],
@@ -3795,7 +3797,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "8e25ef8cec4a2ee05ef0ee0a27049bf2c0b043ccf08b193c51566aa4a8769695"
     ],
@@ -3818,7 +3820,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "e6d62232d035a3a7858969027a6d4250aabfed6ee8b4070fe90518786a755f22"
     ],
@@ -3841,7 +3843,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "d1b50239adc73ccf4e5bf2fb63aa1cf98527378ef6b4b87ed24824ee11188d2e"
     ],
@@ -3865,7 +3867,7 @@
     "isAdultOnly": false,
     "featured": true,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "403505c7459a5ad499eda25b002c904b90e3acceb47eb97aac0a73ecbdafd532"
     ],
@@ -3888,7 +3890,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "fd7cda29328336abcb9a08446c3002cfa7cd175f4c449288614f1078be9fb654"
     ],
@@ -3911,7 +3913,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "110b1c34d0621540724deda73603c178502c6c50c966ec2de1b159b875516c9c"
     ],
@@ -3934,7 +3936,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "fd0510ac54fddbfcba7c05e944be7e136fffe3b436b6662f62dc00e55a015618"
     ],
@@ -3957,7 +3959,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "f593ac1183dec3dab124d154e3c9a86ce9eaa38ce38399e854d1d6be81871693"
     ]
@@ -3974,7 +3976,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "adbf161b08e88133c0439d6edae707b467d121be27f85e7abefa9bf5c981814f"
     ]
@@ -3991,7 +3993,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "bee32b2345df8566f0e002b4380ed400d7c83c0f2d89750a5ace591be5d53428"
     ]
@@ -4008,7 +4010,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "0cb139f319c855996ef3cb3ef81e08457367fe57cace1f8be4bb9ab66b4b90a6"
     ],
@@ -4032,7 +4034,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "014fbecea659ce3c85b587b0ca5976b9f23c31acde745bb65f87bedc0b11b731"
     ]
@@ -4049,7 +4051,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "420d457c58a8dc69f28d17f100cc6fd983849987af9ef73d23b66e38a89493e1"
     ]
@@ -4066,7 +4068,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "0c988763f180a360725f274acb6110a2212e78b35be7c51abaeac80a36601298"
     ],
@@ -4090,7 +4092,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Банку закрито",
     "imageHashes": [
       "394aa489a28ce55cedc90c4426f2959aa11390d090adeac8b33e89b9ee2eaa32"
@@ -4108,7 +4110,7 @@
     "isVisaOnly": false,
     "isAdultOnly": true,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "fb007086263716aacd938520b6c29b57158ee72403c3189fbbdd2bc80b78c98a"
     ],
@@ -4132,7 +4134,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "bf0c13b575697e300593e8206b86cab092bf326466fd12a888f96c89ad2ee415"
     ],
@@ -4159,7 +4161,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "8b104af8842d5cfe3b4886b221ff99af8995e2ee02fbf7deacd90ee1785ffd39"
     ],
@@ -4182,7 +4184,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "c7636bea5534eacf6fd209f5cd197f741bf52a11d2dc286fbab8886c53b0ad25"
     ],
@@ -4205,7 +4207,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "00958f18727b8e27b04d2f30f80980c1a4636c2812af5f0c9210e477fff974b4"
     ],
@@ -4228,7 +4230,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "59e2102ca7dc09fb3692bcfd0a02b10fdabda9e88dffdb249c1876a23194d57f"
     ],
@@ -4246,7 +4248,7 @@
     "status": "Доступний",
     "minimumValue": 50,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Базовий русоріз» на Base. Мінімальна сума підписки — від 50 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/D8S1XKUKn6bqBX",
     "image": "skin/sternenko-rusoriz-1-9aaae92a.png",
@@ -4278,7 +4280,7 @@
     "status": "Доступний",
     "minimumValue": 10,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Вітаємо у Спільноті!» на Base. Мінімальна сума підписки — від 10 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/XgAqUC4ifBtGL",
     "image": "skin/sternenko-opora-spilnoty-1-b841a2de.png",
@@ -4315,7 +4317,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "6108a0ab3d4d4f75164800fe157c3a3789a73edd9ac25d990faea068bb1d0ebe"
     ],
@@ -4338,7 +4340,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "0587d8a741040ca124c6ef74c2e9c180aad4c4a908c608f98a331c9ed05d0ea9"
     ]
@@ -4355,7 +4357,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "828ad9903409b0afe94d1e14f25941828628730e59f78c3c7603c8821f35bdd4",
       "208b620be763fb6891d8cb5d9c0c7987bbbc89a7af3c57525facc99587fc693f"
@@ -4384,7 +4386,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "e41ecda523acf8734a8c0a6f0ece62d68644a5adb644d1b7dc3fc475d48bb5a1"
     ],
@@ -4411,7 +4413,7 @@
     "isVisaOnly": false,
     "isAdultOnly": false,
     "addedAt": "2026-08-01T18:25:50+03:00",
-    "lastVerifiedAt": "2026-08-09",
+    "lastVerifiedAt": "2026-12-11",
     "imageHashes": [
       "e33120e6af140777f2469d3bc36e7a913fd3e22a4cf138132ff446ef964b3c5b"
     ]
@@ -4433,7 +4435,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.037Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4463,7 +4465,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.145Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4493,7 +4495,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.184Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4522,7 +4524,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.366Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4541,7 +4543,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-10T18:45:53.435Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Дід Шинобі - ветеран 4 війни Шинобі, на пенсіі» у monobaza. Мінімальна сума підписки — від 50 грн/міс.\n50 грн/міс. - 1 скін\n199 грн/міс. - 2 скіни",
     "sourceUrl": "https://base.monobank.ua/8YS3SWXotttv5e#subscriptions",
     "image": "skin/base-did-shynobi-veteran-4-viiny-shynobi-na-pensii.png",
@@ -4580,7 +4582,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.476Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4608,7 +4610,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.509Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4642,7 +4644,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.613Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4667,7 +4669,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.660Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4695,7 +4697,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.715Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4724,7 +4726,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.799Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4753,7 +4755,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.846Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4781,7 +4783,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.889Z",
-    "lastVerifiedAt": "2026-09-29",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4809,7 +4811,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.927Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4837,7 +4839,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:53.968Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4875,7 +4877,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:54.245Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4900,7 +4902,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:54.282Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4928,7 +4930,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:54.319Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:50:07.847Z",
       "status": 200,
@@ -4956,7 +4958,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:54.357Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -4975,7 +4977,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-10T18:45:54.425Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «УТ-2: 2 скіни» у monobaza. Мінімальна сума підписки — від 39 грн/міс.\n39 грн/міс. - 1 скін\n119 грн/міс. - 2 скіна",
     "sourceUrl": "https://base.monobank.ua/yt2#subscriptions",
     "image": "skin/base-ut-2-2-skiny.png",
@@ -5024,7 +5026,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:54.579Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5040,7 +5042,7 @@
     "status": "Доступний",
     "minimumValue": 99,
     "addedAt": "2026-08-10T18:45:54.681Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Прихильник.» на Base. Мінімальна сума підписки — від 99 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/7s9ZTKeBPmhSuT",
     "image": "skin/base-konsul-pro-ideolohiyu.png",
@@ -5084,7 +5086,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:54.747Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5109,7 +5111,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:54.775Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5144,7 +5146,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:54.895Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5160,7 +5162,7 @@
     "status": "Доступний",
     "minimumValue": 100,
     "addedAt": "2026-08-10T18:45:54.988Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Мотив» на Base. Мінімальна сума підписки — від 100 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/4JWiJEKWLNqL6Z",
     "image": "skin/base-pidtrymai-tretyu-shturmovu-1-88a04fec.png",
@@ -5207,7 +5209,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.023Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5235,7 +5237,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.079Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5264,7 +5266,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.129Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5293,7 +5295,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.255Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5322,7 +5324,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.292Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5341,7 +5343,7 @@
     "status": "Доступний",
     "minimumValue": 0,
     "addedAt": "2026-08-10T18:45:55.415Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Останній Капіталіст» у monobaza. Мінімальна сума підписки — від 250 грн/міс.\n250 грн/міс. - 1 скін\n600 грн/міс. - 2 скіни\n1250 грн/міс. - 3 скіни",
     "sourceUrl": "https://base.monobank.ua/2gkjik9WjTdxnr#subscriptions",
     "image": "skin/base-ostannii-kapitalist.png",
@@ -5382,7 +5384,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.450Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5401,7 +5403,7 @@
     "status": "Доступний",
     "minimumValue": 150,
     "addedAt": "2026-08-10T18:45:55.561Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Любчик» на Base. Мінімальна сума підписки — від 150 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/4bUjssG4F8L9b2",
     "image": "skin/base-patronatna-sluzhba-yanholy.webp",
@@ -5442,7 +5444,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.672Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5471,7 +5473,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.707Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5499,7 +5501,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.741Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5518,7 +5520,7 @@
     "status": "Доступний",
     "minimumValue": 50,
     "addedAt": "2026-08-10T18:45:55.862Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Десь бачив» на Base. Мінімальна сума підписки — від 50 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/148zhT8joapNQX",
     "image": "skin/base-khimikdavid.webp",
@@ -5558,7 +5560,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.907Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5586,7 +5588,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.939Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5614,7 +5616,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:55.976Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5642,7 +5644,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:56.009Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5670,7 +5672,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:56.037Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T06:55:07.948Z",
       "status": 200,
@@ -5698,7 +5700,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:56.079Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
       "status": 200,
@@ -5717,7 +5719,7 @@
     "status": "Доступний",
     "minimumValue": 66,
     "addedAt": "2026-08-10T18:45:56.239Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «La Fabriq Картка» на Base. Мінімальна сума підписки — від 66 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/DhCCpd3A3CERuU",
     "image": "skin/base-maksym-kilderov.webp",
@@ -5749,7 +5751,7 @@
     "status": "Доступний",
     "minimumValue": 50,
     "addedAt": "2026-08-10T18:45:56.519Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «#ПотребуюПростору» на Base. Мінімальна сума підписки — від 50 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/9UXnKpBEaDJUH9",
     "image": "skin/base-bf-blahodiinyi-fond-havkit.webp",
@@ -5794,7 +5796,7 @@
     "status": "Доступний",
     "minimumValue": 100,
     "addedAt": "2026-08-10T18:45:56.677Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "description": "Скін доступний у підписці «Кіт відповідальний» на Base. Мінімальна сума підписки — від 100 грн/міс.",
     "sourceUrl": "https://base.monobank.ua/sp/BXMhKzbqtE243y",
     "image": "skin/base-bihus-info.webp",
@@ -5838,7 +5840,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:56.761Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
       "status": 200,
@@ -5867,7 +5869,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:56.940Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
       "status": 200,
@@ -5896,7 +5898,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:56.996Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
       "status": 200,
@@ -5925,7 +5927,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T18:45:57.133Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
       "status": 200,
@@ -5953,7 +5955,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T19:10:33.241Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
       "status": 200,
@@ -5977,7 +5979,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T19:10:33.243Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
       "status": 200,
@@ -6001,7 +6003,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T19:10:33.248Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
       "status": 200,
@@ -6025,7 +6027,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T19:10:33.250Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Банку розбито"
   },
   {
@@ -6044,7 +6046,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T19:10:33.253Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Банку розбито"
   },
   {
@@ -6063,7 +6065,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T19:10:33.257Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Акція завершена.",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
@@ -6088,7 +6090,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T19:10:33.259Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Акція завершена.",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
@@ -6113,7 +6115,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-10T19:10:33.261Z",
-    "lastVerifiedAt": "2026-08-10",
+    "lastVerifiedAt": "2026-12-11",
     "unavailableReason": "Акція завершена.",
     "linkCheck": {
       "checkedAt": "2026-12-11T07:00:07.882Z",
@@ -6141,7 +6143,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6175,7 +6177,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6209,7 +6211,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6243,7 +6245,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6277,7 +6279,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6311,7 +6313,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6345,7 +6347,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6379,7 +6381,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6413,7 +6415,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6447,7 +6449,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6483,7 +6485,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6517,7 +6519,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6551,7 +6553,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6585,7 +6587,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6619,7 +6621,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6653,7 +6655,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6689,7 +6691,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6723,7 +6725,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6757,7 +6759,7 @@
     "isAdultOnly": false,
     "featured": false,
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
@@ -6792,7 +6794,7 @@
     "featured": false,
     "baseAccountType": "creator",
     "addedAt": "2026-08-17T00:00:00.000Z",
-    "lastVerifiedAt": "2026-08-17",
+    "lastVerifiedAt": "2026-12-11",
     "availabilityHistory": [
       {
         "date": "2026-08-17T00:00:00.000Z",
