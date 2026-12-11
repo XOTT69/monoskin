@@ -222,7 +222,7 @@
     "status": "Доступний",
     "minimumValue": 200,
     "addedAt": "2026-10-31T15:43:57.935Z",
-    "lastVerifiedAt": "2026-10-31",
+    "lastVerifiedAt": "2026-12-11",
     "description": "За донат від 200 грн.",
     "sourceUrl": "https://send.monobank.ua/jar/9PYbQNQaGU",
     "image": "skin/skin-pidrozdilu-muramasa-1-7eeaaf2c.webp",
@@ -237,13 +237,7 @@
         "date": "2026-10-31T15:43:57.935Z",
         "status": "Доступний"
       }
-    ],
-    "linkCheck": {
-      "checkedAt": "2026-12-11T06:25:08.069Z",
-      "status": 200,
-      "finalUrl": "https://send.monobank.ua/jar/9PYbQNQaGU",
-      "ok": true
-    }
+    ]
   },
   {
     "id": "skin-dlya-studentiv-knu-im-tarasa-shevchenka",
