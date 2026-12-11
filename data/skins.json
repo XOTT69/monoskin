@@ -31,11 +31,12 @@
     "minimumValue": 0,
     "addedAt": "2026-12-11T17:13:47.203Z",
     "lastVerifiedAt": "2026-12-11",
+    "unavailableReason": "Видача За отримання ЗП від військової частини",
     "description": "За отримання ЗП від військової частини",
     "sourceUrl": "",
-    "image": "skin/82-vdshv.jpg",
+    "image": "skin/82-vdshv-1-1e9fa3cd.webp",
     "imageHashes": [
-      "247e9a375098b7657cb89709a0cd57607cbcfadc89b8fe8f48fcf806367cae10"
+      "1e9fa3cd6cd4ca4b3b7146d97297a2c2bc2565982270b3486abfa34bb351d809"
     ],
     "isVisaOnly": false,
     "isAdultOnly": false,
@@ -44,6 +45,11 @@
       {
         "date": "2026-12-11T17:13:47.203Z",
         "status": "Недоступний"
+      },
+      {
+        "date": "2026-12-11T17:19:35.359Z",
+        "status": "Недоступний",
+        "reason": "Видача За отримання ЗП від військової частини"
       }
     ]
   },
