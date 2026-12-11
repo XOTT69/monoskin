@@ -1,5 +1,29 @@
 [
   {
+    "id": "skin-triyky",
+    "name": "Скін Трійки",
+    "method": "Донат на банку",
+    "status": "Доступний",
+    "minimumValue": 200,
+    "addedAt": "2026-12-11T17:16:52.999Z",
+    "lastVerifiedAt": "2026-12-11",
+    "description": "Донат на банку від 200 грн",
+    "sourceUrl": "https://send.monobank.ua/jar/4Mj9SrQYMB",
+    "image": "skin/skin-triyky-1-3143145f.webp",
+    "imageHashes": [
+      "3143145fda03210921bd87aadabe4b84e91caa0cc7b2c47976614639dc36151b"
+    ],
+    "isVisaOnly": false,
+    "isAdultOnly": false,
+    "featured": false,
+    "availabilityHistory": [
+      {
+        "date": "2026-12-11T17:16:53.000Z",
+        "status": "Доступний"
+      }
+    ]
+  },
+  {
     "id": "82-vdshv",
     "name": "82 вдшв",
     "method": "Безкоштовний",
