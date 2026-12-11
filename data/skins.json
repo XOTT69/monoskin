@@ -1,5 +1,29 @@
 [
   {
+    "id": "82-vdshv",
+    "name": "82 вдшв",
+    "method": "Безкоштовний",
+    "status": "Недоступний",
+    "minimumValue": 0,
+    "addedAt": "2026-12-11T17:13:47.203Z",
+    "lastVerifiedAt": "2026-12-11",
+    "description": "За отримання ЗП від військової частини",
+    "sourceUrl": "",
+    "image": "skin/82-vdshv.jpg",
+    "imageHashes": [
+      "247e9a375098b7657cb89709a0cd57607cbcfadc89b8fe8f48fcf806367cae10"
+    ],
+    "isVisaOnly": false,
+    "isAdultOnly": false,
+    "featured": false,
+    "availabilityHistory": [
+      {
+        "date": "2026-12-11T17:13:47.203Z",
+        "status": "Недоступний"
+      }
+    ]
+  },
+  {
     "id": "skin-prysvyachenyy-dnyu-svyatoho-mykolaya",
     "name": "Скін присвячений Дню святого Миколая",
     "method": "Доступні всім",
