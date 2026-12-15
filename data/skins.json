@@ -1,5 +1,29 @@
 [
   {
+    "id": "povernys-zhyvym-kh-alexsoft",
+    "name": "Повернись Живим х AlexSoft",
+    "method": "Донат на банку",
+    "status": "Доступний",
+    "minimumValue": 200,
+    "addedAt": "2026-12-15T15:18:30.164Z",
+    "lastVerifiedAt": "2026-12-15",
+    "description": "За донат 200 грн на банку",
+    "sourceUrl": "https://send.monobank.ua/jar/8svffMA4m5",
+    "image": "skin/povernys-zhyvym-kh-alexsoft-1-1e669bf3.png",
+    "imageHashes": [
+      "1e669bf3bb3a1cd49b2e5b370715619f910e620aa5eebf4e7244c2af36181c04"
+    ],
+    "isVisaOnly": false,
+    "isAdultOnly": false,
+    "featured": false,
+    "availabilityHistory": [
+      {
+        "date": "2026-12-15T15:18:30.165Z",
+        "status": "Доступний"
+      }
+    ]
+  },
+  {
     "id": "skin-triyky",
     "name": "Скін Трійки",
     "method": "Донат на банку",
