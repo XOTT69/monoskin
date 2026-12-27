@@ -607,11 +607,12 @@
   {
     "id": "skin-mate-academy",
     "name": "Скін Mate Academy",
-    "method": "Донат на банку",
-    "status": "Доступний",
-    "minimumValue": 200,
+    "method": "Безкоштовний",
+    "status": "Недоступний",
+    "minimumValue": 0,
     "addedAt": "2026-08-28T13:26:33.630Z",
     "lastVerifiedAt": "2026-12-11",
+    "unavailableReason": "Банка закрита",
     "description": "За донат на банку від 200 грн",
     "sourceUrl": "https://send.monobank.ua/jar/sFU1dMu4U",
     "image": "skin/skin-mate-academy-1-dd1074ae.webp",
@@ -625,14 +626,13 @@
       {
         "date": "2026-08-28T13:26:33.631Z",
         "status": "Доступний"
+      },
+      {
+        "date": "2026-12-27T20:28:29.056Z",
+        "status": "Недоступний",
+        "reason": "Банка закрита"
       }
-    ],
-    "linkCheck": {
-      "checkedAt": "2026-12-25T07:55:06.385Z",
-      "status": 200,
-      "finalUrl": "https://send.monobank.ua/jar/sFU1dMu4U",
-      "ok": true
-    }
+    ]
   },
   {
     "id": "1-y-okremyy-medychnyy-batalyon",
