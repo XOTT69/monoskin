@@ -1,5 +1,30 @@
 [
   {
+    "id": "druhyy-skin-odyn-vdoma",
+    "name": "Другий скін Один вдома",
+    "method": "Безкоштовний",
+    "status": "Недоступний",
+    "minimumValue": 0,
+    "addedAt": "2026-12-27T20:31:06.978Z",
+    "unavailableReason": "видача у період з 24.12 по 31.12",
+    "description": "За покупки в продуктовому магазині від 1500 грн, ро суму клієнтам не кажемо\nЦей особливий скін створили, щоб додати вам новорічного настрою :christmas_tree:\nЙого видають за покупки до свят у продуктових магазинах, але більше деталей розповісти не можемо :wink:",
+    "sourceUrl": "",
+    "image": "skin/druhyy-skin-odyn-vdoma-1-a33ce2bb.webp",
+    "imageHashes": [
+      "a33ce2bb7cc3aabc301a2c4bad419a0814ee6c2583edf0ce7c1d6ddbbef7ae57"
+    ],
+    "isVisaOnly": false,
+    "isAdultOnly": false,
+    "featured": false,
+    "availabilityHistory": [
+      {
+        "date": "2026-12-27T20:31:06.978Z",
+        "status": "Недоступний",
+        "reason": "видача у період з 24.12 по 31.12"
+      }
+    ]
+  },
+  {
     "id": "povernys-zhyvym-kh-alexsoft",
     "name": "Повернись Живим х AlexSoft",
     "method": "Донат на банку",
