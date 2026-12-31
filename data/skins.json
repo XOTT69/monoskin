@@ -1,5 +1,29 @@
 [
   {
+    "id": "skin-kontrlve",
+    "name": "Скін КОНТРЛВЕ",
+    "method": "Донат на банку",
+    "status": "Доступний",
+    "minimumValue": 300,
+    "addedAt": "2026-12-31T19:51:28.555Z",
+    "lastVerifiedAt": "2026-12-31",
+    "description": "За донат на банку від 300 грн",
+    "sourceUrl": "https://send.monobank.ua/jar/73BmCgseab",
+    "image": "skin/skin-kontrlve-1-07621e14.webp",
+    "imageHashes": [
+      "07621e1464867e34f98474076a0f3b89a7e5816bc2ca2550e4b6ddb207959efa"
+    ],
+    "isVisaOnly": false,
+    "isAdultOnly": false,
+    "featured": false,
+    "availabilityHistory": [
+      {
+        "date": "2026-12-31T19:51:28.555Z",
+        "status": "Доступний"
+      }
+    ]
+  },
+  {
     "id": "druhyy-skin-odyn-vdoma",
     "name": "Другий скін Один вдома",
     "method": "Безкоштовний",
